@@ -2580,7 +2580,13 @@ a:hover {
   font-size: 7px;
   color: #3f97da;
 }
-
+#button{
+  background-color: transparent; 
+  padding: 10px 50px; 
+  color: #04628F; 
+  border-color: #04628F; 
+  font-size: 20px; font-family: 'Poppins';
+}
 /*MAP*/
 .uni-about-map {
   position: relative;
