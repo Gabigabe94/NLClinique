@@ -927,7 +927,8 @@ a:hover {
   font-size: 40px;
   margin-left: 80px;
   font-family: 'Poppins';
-  margin-top: 120px;
+  margin-top: 90px;
+  text-align: center;
 }
 .service {
   margin-top: 80px;
@@ -1960,6 +1961,7 @@ a:hover {
 /*OPENING HOURS AND BOOK APPOINTMENT*/
 .uni-home-opening-book {
   margin-top: -100px;
+  margin-bottom: 100px;
   position: relative;
   z-index: 999;
 }
@@ -3555,7 +3557,7 @@ a:hover {
   width: 80px;
   height: 80px;
   float: left;
-  background-color: #3f97da;
+  background-color: #1BA8BF;
   font-family: FontAwesome;
   font-size: 48px;
   font-weight: normal;
@@ -3582,9 +3584,10 @@ a:hover {
 }
 
 .uni-services-opinging-hours .uni-services-opinging-hours-content {
-  background: #3f97da;
+  background: #1AA7BE;
   padding: 20px 30px;
 }
+
 
 .uni-services-opinging-hours .uni-services-opinging-hours-content .table tr:first-child td {
   border-top: none;
@@ -9542,4 +9545,24 @@ a:hover {
 .uni-shortcode-pricing-table-2 .panel-profresinal .panel-footer a {
   background-color: #3f97da;
   color: #fff;
+}
+
+
+.c-page-app{
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  z-index: 1;
+  position: relative;
+  
+}
+.c-form-app {
+  height: 400px;
+  background-color: white;
+  margin-bottom: 200px;
+  z-index: 2;
+    position:absolute;
+    top: -150px;
+
 }
