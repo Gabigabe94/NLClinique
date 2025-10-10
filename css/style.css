@@ -888,7 +888,7 @@ a:hover {
 }
 
 .chere {
-  background: url("/NLCLINIQUE/images/contact.png");
+  background: url("/images/contact.png");
   height: 400px;
   width: 100%;
   display: flex;
@@ -9565,4 +9565,9 @@ a:hover {
     position:absolute;
     top: -150px;
 
+}
+
+#imgheader{
+  height: 100px;
+  width: 900px;
 }
